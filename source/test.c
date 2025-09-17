@@ -34,7 +34,7 @@ int main() {
     assert(h_x != INVALID_HANDLE);
     int* x = (int*)temp_get_ptr(&allocator, h_x);
 
-    short h_y = (short)temp_alloc(&allocator, sizeof(short));
+    int h_y = temp_alloc(&allocator, sizeof(short));
     assert(h_y != INVALID_HANDLE);
     short* y = (short*)temp_get_ptr(&allocator, h_y);
 
